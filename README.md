@@ -22,11 +22,14 @@ An NLP pipeline designed to transform doctor-patient dialogues into structured c
 
 3. Installation
  >>Install the required NLP libraries and download the specialized language model:
+
      pip install -r requirements.txt
+     
      python -m spacy download en_core_web_sm
 
 4. Running the Application
  >> Process the sample transcript and generate the JSON output by running:
+
     python main.py
 
 
